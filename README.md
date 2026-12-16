@@ -7,6 +7,11 @@ The system streamlines blood donation tracking, request management, and real-tim
 
 ---
 
+<p align="center">
+  <img src="UI-preview\Blood_Bank_UI_Showcase.png" alt="UI" width="" />
+</p>
+
+
 ## 🚀 Key Features
 
 - 🔐 **Authentication:** Secure user registration and login using JDBC-based credentials and `SharedPreferences` session management.
