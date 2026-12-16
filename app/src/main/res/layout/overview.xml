@@ -1,0 +1,37 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Row" android:background="@drawable/banner" android:padding="18dp">
+    <ImageView android:layout_width="124dp" android:layout_height="128dp"
+        android:layout_gravity="end|top" android:layout_marginTop="-8dp"
+        android:src="@drawable/bag_art" android:contentDescription="@null" />
+
+    <LinearLayout style="@style/Row" android:orientation="vertical">
+        <TextView style="@style/Label" android:text="@string/units"
+            android:textColor="@color/banner_text" android:layout_marginEnd="108dp" />
+
+        <TextView style="@style/Heading" android:id="@+id/total_units" android:text="@string/unknown"
+            android:textColor="@color/banner_text" android:textSize="40sp" android:layout_marginEnd="96dp" android:minHeight="78dp" />
+
+        <View style="@style/Divider" android:background="#55FFFFFF" android:layout_marginTop="8dp" />
+
+        <LinearLayout style="@style/Row" android:baselineAligned="false" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/Heading" android:id="@+id/donor_count" android:text="@string/unknown"
+                    android:textColor="@color/banner_text" />
+
+                <TextView style="@style/Copy" android:text="@string/donors"
+                    android:textColor="@color/banner_text" android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/Heading" android:id="@+id/pending_requests" android:text="@string/unknown"
+                    android:textColor="@color/banner_text" />
+
+                <TextView style="@style/Copy" android:text="@string/pending"
+                    android:textColor="@color/banner_text" android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="@style/Copy" android:id="@+id/stats_error" android:text="@string/status_error"
+            android:textColor="@color/banner_text" android:visibility="gone" android:layout_marginTop="8dp" />
+    </LinearLayout>
+</FrameLayout>

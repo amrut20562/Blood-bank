@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS users (
     gender VARCHAR(10),
     blood_group VARCHAR(10),
     city VARCHAR(100),
-    district VARCHAR(100),
+    address VARCHAR(100),
     role ENUM('user','admin') NOT NULL DEFAULT 'user'
 );
 

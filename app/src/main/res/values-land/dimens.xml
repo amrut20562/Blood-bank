@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="gutter">64dp</dimen>
+    <dimen name="art_height">120dp</dimen>
+</resources>

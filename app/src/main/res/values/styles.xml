@@ -1,0 +1,130 @@
+<resources>
+    <style name="Page">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:fillViewport">true</item>
+        <item name="android:scrollbars">none</item>
+    </style>
+    <style name="Column">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/gutter</item>
+        <item name="android:paddingEnd">@dimen/gutter</item>
+        <item name="android:paddingBottom">24dp</item>
+    </style>
+    <style name="Row">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+    <style name="Copy">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/muted</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+    <style name="Label" parent="Copy">
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Heading" parent="Label">
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Title" parent="Heading">
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.035</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style>
+    <style name="Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/field_stroke</item>
+        <item name="android:textColorHint">@color/muted</item>
+        <item name="startIconTint">@color/muted</item>
+        <item name="endIconTint">@color/muted</item>
+    </style>
+    <style name="Input" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">58dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="Action" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="cornerRadius">15dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">21dp</item>
+    </style>
+    <style name="Action.Submit">
+        <item name="android:layout_marginTop">24dp</item>
+    </style>
+    <style name="Action.Secondary">
+        <item name="backgroundTint">@color/blush</item>
+        <item name="android:textColor">@color/ruby</item>
+        <item name="iconTint">@color/ruby</item>
+    </style>
+    <style name="Action.Link">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/ruby</item>
+        <item name="iconTint">@color/ruby</item>
+        <item name="rippleColor">@color/blush</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="Action.Menu">
+        <item name="backgroundTint">@color/soft</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="iconTint">@color/ruby</item>
+        <item name="iconGravity">start</item>
+        <item name="iconPadding">14dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+    </style>
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/line</item>
+    </style>
+    <style name="GroupBadge" parent="Heading">
+        <item name="android:minWidth">56dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:padding">6dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/ruby</item>
+        <item name="android:background">@drawable/badge</item>
+    </style>
+    <style name="Results">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:divider">@color/line</item>
+        <item name="android:dividerHeight">1dp</item>
+    </style>
+</resources>

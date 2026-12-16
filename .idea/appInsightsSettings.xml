@@ -9,10 +9,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="com.Ranti_Manus.myapplication" />
-                  <option name="mobileSdkAppId" value="1:292691738656:android:0290cb61b3e3eae778bc45" />
-                  <option name="projectId" value="first-firebase-project-7ad4c" />
-                  <option name="projectNumber" value="292691738656" />
+                  <option name="appId" value="PLACEHOLDER" />
+                  <option name="mobileSdkAppId" value="" />
+                  <option name="projectId" value="" />
+                  <option name="projectNumber" value="" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

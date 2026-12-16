@@ -1,0 +1,20 @@
+<resources>
+    <string name="group_a_plus" translatable="false">A+</string>
+    <string name="group_a_minus" translatable="false">A-</string>
+    <string name="group_b_plus" translatable="false">B+</string>
+    <string name="group_b_minus" translatable="false">B-</string>
+    <string name="group_o_plus" translatable="false">O+</string>
+    <string name="group_o_minus" translatable="false">O-</string>
+    <string name="group_ab_plus" translatable="false">AB+</string>
+    <string name="group_ab_minus" translatable="false">AB-</string>
+    <string-array name="groups" translatable="false">
+        <item>@string/group_a_plus</item>
+        <item>@string/group_a_minus</item>
+        <item>@string/group_b_plus</item>
+        <item>@string/group_b_minus</item>
+        <item>@string/group_o_plus</item>
+        <item>@string/group_o_minus</item>
+        <item>@string/group_ab_plus</item>
+        <item>@string/group_ab_minus</item>
+    </string-array>
+</resources>

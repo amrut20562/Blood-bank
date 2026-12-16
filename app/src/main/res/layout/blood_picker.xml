@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Row" android:orientation="vertical" android:layout_marginTop="20dp">
+    <TextView style="@style/Label" android:text="@string/blood_group"
+        android:labelFor="@id/Spinner_blood_group" />
+
+    <FrameLayout style="@style/Row" android:background="@drawable/panel" android:layout_marginTop="8dp">
+        <Spinner android:id="@+id/Spinner_blood_group"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="56dp" android:layout_marginHorizontal="10dp"
+            android:entries="@array/groups" android:prompt="@string/blood_group" />
+    </FrameLayout>
+</LinearLayout>

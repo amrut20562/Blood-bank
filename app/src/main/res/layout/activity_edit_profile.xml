@@ -1,230 +1,68 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:background="@color/white"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context=".EditProfileActivity">
+    style="@style/Page">
+    <LinearLayout style="@style/Column">
+        <include layout="@layout/back_bar" />
 
-    <ImageView
-        android:layout_width="150dp"
-        android:layout_height="150sp"
-        android:layout_gravity="center"
-        android:layout_margin="20dp"
-        android:src="@drawable/account_logo"
-        android:contentDescription="TODO" />
+        <TextView style="@style/Title" android:text="@string/edit_profile" />
 
-   <androidx.core.widget.NestedScrollView
-       android:layout_width="match_parent"
-       android:layout_height="match_parent"
-       >
-       <LinearLayout
-           android:layout_margin="20dp"
-           android:layout_width="match_parent"
-           android:layout_height="match_parent"
-           android:orientation="vertical">
-           <TextView
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field" android:hint="@string/name"
+            app:startIconDrawable="@drawable/ic_profile">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/Input" android:id="@+id/name" android:inputType="textPersonName|textCapWords"
+                android:autofillHints="name" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/name_"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
-           <com.google.android.material.textfield.TextInputLayout
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               app:boxCornerRadiusBottomEnd="10dp"
-               app:boxCornerRadiusBottomStart="10dp"
-               app:boxCornerRadiusTopEnd="10dp"
-               app:boxCornerRadiusTopStart="10dp">
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field" android:hint="@string/email"
+            app:startIconDrawable="@drawable/ic_mail">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/Input" android:id="@+id/email" android:inputType="textEmailAddress"
+                android:autofillHints="emailAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-               <EditText
-                   android:id="@+id/name"
-                   android:layout_width="match_parent"
-                   android:layout_height="wrap_content"
-                   android:layout_margin="10dp"
-                   android:autofillHints=""
-                   android:hint="@string/name_"
-                   android:inputType="text" />
-           </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field" android:hint="@string/mobile_number"
+            app:startIconDrawable="@drawable/ic_phone">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/Input" android:id="@+id/mobile_num" android:inputType="phone"
+                android:autofillHints="phone" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-           <TextView
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/email"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
+        <TextView style="@style/Label" android:text="@string/gender"
+            android:layout_marginTop="20dp" />
 
-           <com.google.android.material.textfield.TextInputLayout
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               app:boxCornerRadiusBottomEnd="10dp"
-               app:boxCornerRadiusBottomStart="10dp"
-               app:boxCornerRadiusTopEnd="10dp"
-               app:boxCornerRadiusTopStart="10dp"
-               >
-               <EditText
-                   android:id="@+id/email"
-                   android:layout_margin="10dp"
-                   android:layout_width="match_parent"
-                   android:layout_height="wrap_content"
-                   android:hint="@string/email"
-                   android:inputType="textEmailAddress"
-                   android:autofillHints="" />
-           </com.google.android.material.textfield.TextInputLayout>
+        <RadioGroup style="@style/Row" android:id="@+id/gender_radio" android:orientation="horizontal">
+            <RadioButton android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:id="@+id/male" android:text="@string/male" />
 
-           <TextView
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/mobile_number"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
+            <RadioButton android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:id="@+id/female" android:text="@string/female" />
 
-           <com.google.android.material.textfield.TextInputLayout
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               app:boxCornerRadiusBottomEnd="10dp"
-               app:boxCornerRadiusBottomStart="10dp"
-               app:boxCornerRadiusTopEnd="10dp"
-               app:boxCornerRadiusTopStart="10dp"
-               >
-               <EditText
-                   android:id="@+id/mobile_num"
-                   android:layout_margin="10dp"
-                   android:layout_width="match_parent"
-                   android:layout_height="wrap_content"
-                   android:hint="@string/mobile_number"
-                   android:maxLength="12"
-                   android:inputType="number"
-                   android:autofillHints="" />
-           </com.google.android.material.textfield.TextInputLayout>
-           <TextView
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/gender"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
+            <RadioButton android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:id="@+id/other" android:text="@string/other" />
+        </RadioGroup>
 
-          <RadioGroup
-              android:id="@+id/gender_radio"
-              android:layout_margin="10dp"
-              android:padding="10dp"
-              android:layout_width="match_parent"
-              android:layout_height="wrap_content">
-              <RadioButton
-                  android:id="@+id/male"
-                  android:layout_width="match_parent"
-                  android:layout_height="match_parent"
-                  android:text="@string/male"/>
-              <RadioButton
-                  android:id="@+id/female"
-                  android:layout_width="match_parent"
-                  android:layout_height="match_parent"
-                  android:text="@string/female"/>
-              <RadioButton
-                  android:id="@+id/other"
-                  android:layout_width="match_parent"
-                  android:layout_height="match_parent"
-                  android:text="@string/other"/>
+        <include layout="@layout/blood_picker" />
 
-          </RadioGroup>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field" android:hint="@string/address"
+            app:startIconDrawable="@drawable/ic_home">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/Input" android:id="@+id/address" android:inputType="textPostalAddress"
+                android:autofillHints="postalAddress" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-           <TextView
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/blood_group"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
-           <Spinner
-               android:id="@+id/Spinner_blood_group"
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:spinnerMode="dropdown"
-               android:layout_margin="10dp"
-               android:padding="10dp"
-               />
-           <TextView
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Field" android:hint="@string/city"
+            app:startIconDrawable="@drawable/ic_pin">
+            <com.google.android.material.textfield.TextInputEditText
+                style="@style/Input" android:id="@+id/city" android:inputType="textCapWords"
+                android:autofillHints="postalAddressLocality" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/address"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
-           <com.google.android.material.textfield.TextInputLayout
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               app:boxCornerRadiusBottomEnd="10dp"
-               app:boxCornerRadiusBottomStart="10dp"
-               app:boxCornerRadiusTopEnd="10dp"
-               app:boxCornerRadiusTopStart="10dp"
-               >
-               <EditText
-                   android:id="@+id/address"
-                   android:layout_margin="10dp"
-                   android:layout_width="match_parent"
-                   android:layout_height="wrap_content"
-                   android:hint="@string/address"
-                   android:inputType="text"
-                   android:autofillHints="" />
-
-           </com.google.android.material.textfield.TextInputLayout>
-
-           <TextView
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/city"
-               android:textStyle="bold"
-               android:textSize="20sp"
-               android:layout_margin="10dp"/>
-           <com.google.android.material.textfield.TextInputLayout
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               app:boxCornerRadiusBottomEnd="10dp"
-               app:boxCornerRadiusBottomStart="10dp"
-               app:boxCornerRadiusTopEnd="10dp"
-               app:boxCornerRadiusTopStart="10dp"
-               >
-               <EditText
-                   android:id="@+id/city"
-                   android:layout_margin="10dp"
-                   android:layout_width="match_parent"
-                   android:layout_height="wrap_content"
-                   android:hint="@string/city"
-                   android:inputType="text"
-                   android:autofillHints="" />
-
-           </com.google.android.material.textfield.TextInputLayout>
-
-
-           <com.google.android.material.button.MaterialButton
-               android:id="@+id/edit_btn"
-               android:layout_width="match_parent"
-               android:layout_height="wrap_content"
-               android:text="@string/save"
-               android:textSize="20sp"
-               android:padding="20dp"
-               android:backgroundTint="#00BCD4"
-               app:cornerRadius="12dp"
-               android:layout_gravity="center"
-               android:layout_marginTop="70dp"
-               android:layout_marginStart="20dp"
-               android:layout_marginEnd="20dp"
-               android:layout_marginBottom="500dp"
-               android:textColor="@color/black"
-               android:textStyle="normal"
-               android:gravity="center"/>
-       </LinearLayout>
-
-
-   </androidx.core.widget.NestedScrollView>
-
-
-</LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Submit" android:id="@+id/edit_btn" android:text="@string/save" />
+    </LinearLayout>
+</ScrollView>

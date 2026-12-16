@@ -1,28 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context=".Fragment_searchDoner">
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Column" android:layout_height="match_parent" android:paddingBottom="0dp">
+    <include layout="@layout/brand" />
 
-    <TextView
-        android:visibility="gone"
-        android:id="@+id/Donor_text"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Donor List"
-        android:textSize="30sp"
-        android:padding="10dp"
-        android:layout_margin="10dp"
-        android:layout_gravity="center"/>
+    <TextView style="@style/Title" android:text="@string/find" />
 
-    <ListView
-        android:id="@+id/search_list"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_marginStart="20sp"
-        android:layout_marginEnd="20dp"/>
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Field" android:hint="@string/search"
+        app:startIconDrawable="@drawable/ic_search"
+        app:endIconMode="clear_text" android:layout_marginTop="8dp">
+        <com.google.android.material.textfield.TextInputEditText
+            style="@style/Input" android:id="@+id/filter" android:inputType="text"
+            android:imeOptions="actionSearch" />
+    </com.google.android.material.textfield.TextInputLayout>
 
+    <ListView style="@style/Results" android:id="@+id/search_list" />
 
+    <include layout="@layout/list_state" />
 </LinearLayout>

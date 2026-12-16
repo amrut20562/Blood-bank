@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Page">
+    <LinearLayout style="@style/Column">
+        <include layout="@layout/brand" />
+
+        <TextView style="@style/Title" android:text="@string/admin" />
+
+        <include layout="@layout/overview" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Menu" android:id="@+id/requests" android:text="@string/manage"
+            app:icon="@drawable/ic_clipboard" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Menu" android:id="@+id/donations" android:text="@string/history"
+            app:icon="@drawable/ic_history" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Menu" android:id="@+id/inventory" android:text="@string/inventory"
+            app:icon="@drawable/ic_drop" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Link" android:id="@+id/logout" android:text="@string/log_out"
+            app:icon="@drawable/ic_logout"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

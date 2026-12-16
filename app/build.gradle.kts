@@ -15,7 +15,7 @@ fun String.asBuildConfigString(): String =
     "\"" + replace("\\", "\\\\").replace("\"", "\\\"") + "\""
 
 android {
-    namespace = "com.Ranti_Manus.myapplication"
+    namespace = "com.example.BloodBank"
     compileSdk = 34
 
     buildFeatures {
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.Ranti_Manus.myapplication"
+        applicationId = "com.example.BloodBank"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

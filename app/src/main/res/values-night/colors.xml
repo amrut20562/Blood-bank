@@ -1,0 +1,11 @@
+<resources>
+    <color name="ink">#F4F5FA</color>
+    <color name="muted">#B1B9CC</color>
+    <color name="line">#434B5E</color>
+    <color name="paper">#121723</color>
+    <color name="soft">#202736</color>
+    <color name="ruby">#FF92A7</color>
+    <color name="blush">#482138</color>
+    <color name="pine">#72E1BC</color>
+    <color name="mint">#153B36</color>
+</resources>

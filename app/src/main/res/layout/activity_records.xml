@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Column" android:layout_height="match_parent" android:paddingBottom="0dp">
+    <include layout="@layout/back_bar" />
+
+    <TextView style="@style/Title" android:id="@+id/title"
+        android:textSize="26sp" />
+
+    <TextView style="@style/Copy" android:id="@+id/description"
+        android:visibility="gone" />
+
+    <ListView style="@style/Results" android:id="@+id/records" />
+
+    <include layout="@layout/list_state" />
+
+    <LinearLayout style="@style/Row" android:id="@+id/actions" android:visibility="gone" android:paddingBottom="12dp">
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action" android:id="@+id/approve" android:text="@string/approve"
+            android:layout_width="0dp" android:layout_weight="1" android:textSize="14sp" android:paddingStart="3dp" android:paddingEnd="3dp" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Secondary" android:id="@+id/reject" android:text="@string/reject"
+            android:layout_width="0dp" android:layout_weight="1" android:textSize="14sp" android:paddingStart="3dp" android:paddingEnd="3dp" android:layout_marginStart="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Secondary" android:id="@+id/complete" android:text="@string/complete"
+            android:layout_width="0dp" android:layout_weight="1" android:textSize="14sp" android:paddingStart="3dp" android:paddingEnd="3dp" android:layout_marginStart="6dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<LinearLayout style="@style/Row" xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:padding="10dp" android:background="@drawable/list_selection">
+    <TextView style="@style/GroupBadge" android:id="@+id/blood_group" />
+
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+        <TextView style="@style/Label" android:id="@+id/headline" />
+
+        <TextView style="@style/Copy" android:id="@+id/details"
+            android:layout_marginTop="3dp" />
+
+        <TextView style="@style/Label" android:id="@+id/status"
+            android:layout_marginTop="6dp" android:textSize="13sp" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="3dp" android:paddingBottom="3dp" />
+    </LinearLayout>
+</LinearLayout>

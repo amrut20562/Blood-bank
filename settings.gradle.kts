@@ -16,6 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "First firebase project"
+rootProject.name = "Bloodbank"
 include(":app")
- 

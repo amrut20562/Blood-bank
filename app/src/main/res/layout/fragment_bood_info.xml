@@ -1,279 +1,111 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    tools:context=".FragmentBoodInfo">
+    style="@style/Page">
+    <LinearLayout style="@style/Column">
+        <include layout="@layout/brand" />
 
-    <!-- TODO: Update blank fragment layout -->
-    <LinearLayout
-        android:id="@+id/layout_2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        >
+        <include layout="@layout/overview" />
 
-        <LinearLayout
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+        <LinearLayout style="@style/Row" android:layout_marginTop="16dp">
+            <com.google.android.material.button.MaterialButton
+                style="@style/Action" android:id="@+id/blood_request_btn" android:text="@string/request_blood"
+                app:icon="@drawable/ic_plus"
+                android:layout_width="0dp" android:layout_weight="1" android:textSize="15sp" android:paddingStart="6dp" android:paddingEnd="6dp" />
 
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="blood group"
-                android:textSize="15sp" />
-
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="available"
-                android:textSize="15sp" />
-
+            <com.google.android.material.button.MaterialButton
+                style="@style/Action.Secondary" android:id="@+id/Donate_btn" android:text="@string/donate_blood"
+                app:icon="@drawable/ic_drop"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="10dp" android:textSize="15sp" android:paddingStart="6dp" android:paddingEnd="6dp" />
         </LinearLayout>
 
-        <LinearLayout
-            android:layout_marginTop="10dp"
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content">
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="A+ "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/A_plus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="A- "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/A_minus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="B+ "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/B_plus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="B- "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/B_minus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="O+ "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/O_plus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="O- "
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/O_minus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="AB+"
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/AB_plus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_marginStart="20dp"
-            android:layout_marginEnd="20dp"
-            android:padding="10dp"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            >
-            <TextView
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="AB-"
-                android:textSize="15sp"
-                />
-            <TextView
-                android:id="@+id/AB_minus"
-                android:layout_weight="1"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="0"
-                android:textSize="15sp"
-                />
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Menu" android:id="@+id/my_requests_btn" android:text="@string/my_requests"
+            app:icon="@drawable/ic_history" />
+
+        <TextView style="@style/Heading" android:text="@string/stock"
+            android:layout_marginTop="24dp" />
+
+        <TextView style="@style/Copy" android:id="@+id/stock_hint" android:text="@string/stock_hint"
+            android:layout_marginTop="2dp" />
+
+        <LinearLayout style="@style/Row" android:layout_marginTop="12dp" android:baselineAligned="false">
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp">
+                <TextView style="@style/Heading" android:text="@string/group_a_plus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/A_plus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp" android:layout_marginStart="10dp">
+                <TextView style="@style/Heading" android:text="@string/group_a_minus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/A_minus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
         </LinearLayout>
 
+        <LinearLayout style="@style/Row" android:layout_marginTop="12dp" android:baselineAligned="false">
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp">
+                <TextView style="@style/Heading" android:text="@string/group_b_plus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
 
+                <TextView style="@style/Label" android:id="@+id/B_plus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
 
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp" android:layout_marginStart="10dp">
+                <TextView style="@style/Heading" android:text="@string/group_b_minus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
 
+                <TextView style="@style/Label" android:id="@+id/B_minus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+        </LinearLayout>
 
+        <LinearLayout style="@style/Row" android:layout_marginTop="12dp" android:baselineAligned="false">
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp">
+                <TextView style="@style/Heading" android:text="@string/group_o_plus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/O_plus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp" android:layout_marginStart="10dp">
+                <TextView style="@style/Heading" android:text="@string/group_o_minus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/O_minus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Row" android:layout_marginTop="12dp" android:baselineAligned="false">
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp">
+                <TextView style="@style/Heading" android:text="@string/group_ab_plus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/AB_plus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+
+            <FrameLayout style="@style/Row" android:layout_width="0dp" android:layout_weight="1" android:background="@drawable/panel"
+                android:padding="12dp" android:layout_marginStart="10dp">
+                <TextView style="@style/Heading" android:text="@string/group_ab_minus"
+                    android:textSize="17sp" android:layout_gravity="center_vertical|start" />
+
+                <TextView style="@style/Label" android:id="@+id/AB_minus" android:text="@string/unknown"
+                    android:layout_gravity="center_vertical|end" android:layout_marginStart="42dp" android:textSize="17sp" />
+            </FrameLayout>
+        </LinearLayout>
     </LinearLayout>
-
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:gravity="center"
-        android:orientation="vertical">
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/blood_request_btn"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/request_blood"
-            android:textSize="20sp"
-            android:padding="15dp"
-            android:backgroundTint="#00BCD4"
-            app:cornerRadius="10dp"
-            android:layout_margin="20dp"
-
-            android:textColor="@color/black"
-            android:textStyle="normal"
-            android:gravity="center"/>
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/Donate_btn"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/donate_blood"
-            android:textSize="20sp"
-            android:padding="15dp"
-            android:backgroundTint="#00BCD4"
-            app:cornerRadius="12dp"
-            android:layout_margin="20dp"
-            android:textColor="@color/black"
-            android:textStyle="normal"
-            android:gravity="center"/>
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/my_requests_btn"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="My Requests"
-            android:textSize="20sp"
-            android:padding="15dp"
-            android:backgroundTint="#00BCD4"
-            app:cornerRadius="12dp"
-            android:layout_margin="20dp"
-            android:textColor="@color/black"
-            android:textStyle="normal"
-            android:gravity="center"/>
-    </LinearLayout>
-
-
-</LinearLayout>
+</ScrollView>

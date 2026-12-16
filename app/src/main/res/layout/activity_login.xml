@@ -1,117 +1,49 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:background="@drawable/hand_blood_drop"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
+    style="@style/Page">
+    <LinearLayout style="@style/Column">
+        <include layout="@layout/brand" />
 
-    tools:context=".Login">
+        <ImageView android:layout_width="match_parent"
+            android:layout_height="@dimen/art_height"
+            android:layout_marginTop="8dp" android:layout_marginBottom="18dp"
+            android:contentDescription="@null" android:src="@drawable/donation_art" />
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:gravity="center"
-        android:orientation="vertical">
-        <TextView
-            android:layout_weight="0.50"
+        <TextView style="@style/Title" android:text="@string/welcome" />
 
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Login"
-            android:textSize="30sp"
-            android:layout_gravity="center"
-            android:layout_margin="30dp"/>
-
-
+        <TextView style="@style/Copy" android:text="@string/login_intro"
+            android:layout_marginBottom="6dp" />
 
         <com.google.android.material.textfield.TextInputLayout
-
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="20dp"
-
-            >
+            style="@style/Field" android:hint="@string/email"
+            app:startIconDrawable="@drawable/ic_mail">
             <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:hint="Email"
-                android:id="@+id/email_in"
-                android:inputType="textEmailAddress"
-
-                />
-
+                style="@style/Input" android:id="@+id/email_in" android:inputType="textEmailAddress"
+                android:autofillHints="emailAddress" android:imeOptions="actionNext" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="20dp"
-
-            >
+            style="@style/Field" android:hint="@string/password"
+            app:startIconDrawable="@drawable/ic_lock" app:endIconMode="password_toggle">
             <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:hint="password"
-                android:id="@+id/pass_in"
-                android:inputType="textPassword"
-
-                />
-
+                style="@style/Input" android:id="@+id/pass_in" android:inputType="textPassword"
+                android:autofillHints="password" android:imeOptions="actionDone" />
         </com.google.android.material.textfield.TextInputLayout>
-        <ProgressBar
-            android:id="@+id/pr_bar"
-            android:visibility="gone"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
 
-        <LinearLayout
-            android:gravity="center"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_weight="0.50"
+        <ProgressBar android:id="@+id/pr_bar" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="6dp"
+            android:indeterminate="true" android:visibility="gone" />
 
-            android:orientation="vertical">
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Submit" android:id="@+id/btn_login" android:text="@string/sign_in"
+            app:icon="@drawable/ic_arrow"
+            app:iconGravity="textEnd" />
+
+        <LinearLayout style="@style/Row" android:gravity="center" android:layout_marginTop="12dp">
+            <TextView style="@style/Copy" android:text="@string/new_user" />
 
             <com.google.android.material.button.MaterialButton
-
-                android:id="@+id/btn_login"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_margin="20sp"
-                android:text="Login"
-                android:textSize="20sp"
-                android:padding="15dp"
-                android:gravity="center"
-                android:backgroundTint="#12D0E8"
-                app:cornerRadius="10dp"
-                tools:ignore="MissingClass" />
-            <View
-                android:layout_width="match_parent"
-                android:layout_height="0.70dp"
-                android:layout_margin="20dp"
-                android:background="@color/black"/>
-
-            <TextView
-                android:id="@+id/register_intent"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Register ?"
-                android:layout_gravity="center"
-                />
-            <View
-
-                android:layout_width="50dp"
-                android:layout_height="0.50dp"
-                android:layout_gravity="center"
-                android:background="@color/black"
-                android:layout_marginBottom="20dp"
-                />
-
-
+                style="@style/Action.Link" android:id="@+id/register_intent" android:text="@string/register" />
         </LinearLayout>
-
-
     </LinearLayout>
-
-</LinearLayout>
+</ScrollView>

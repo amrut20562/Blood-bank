@@ -1,5 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#1B2235</color>
+    <color name="muted">#60697C</color>
+    <color name="line">#D9DEE7</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="soft">#F5F7FA</color>
+    <color name="ruby">#CC123E</color>
+    <color name="blush">#FFE9EE</color>
+    <color name="pine">#00735C</color>
+    <color name="mint">#DDF7EF</color>
+    <color name="banner_text">#FFFFFF</color>
 </resources>

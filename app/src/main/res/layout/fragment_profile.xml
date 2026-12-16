@@ -1,164 +1,52 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
-    android:background="@color/white"
-    tools:context=".Fragment_profile">
+    style="@style/Page">
+    <LinearLayout style="@style/Column">
+        <include layout="@layout/brand" />
 
-    <TextView
-        android:layout_marginStart="10dp"
-        android:layout_marginTop="10dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/my_information"
-        android:textSize="30sp"
-        android:textStyle="bold"
-        />
-    <View
-        android:layout_width="212dp"
-        android:layout_height="2dp"
-        android:background="@color/black"
-        android:layout_marginStart="10dp"
-        android:layout_marginBottom="10dp"/>
+        <TextView style="@style/Title" android:text="@string/profile" />
 
-    <androidx.cardview.widget.CardView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_marginStart="5dp"
-        android:layout_marginTop="5dp"
-        android:layout_marginEnd="5dp"
-        app:cardCornerRadius="10dp">
-        <LinearLayout
+        <LinearLayout style="@style/Row" android:layout_marginTop="12dp" android:background="@drawable/panel" android:padding="16dp">
+            <TextView style="@style/GroupBadge" android:id="@+id/blood_group" android:text="@string/unknown" />
 
-            android:layout_margin="20dp"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:orientation="vertical">
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/name"
-                android:textSize="18sp"
-                android:textStyle="normal"
-                />
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="16dp">
+                <TextView style="@style/Heading" android:id="@+id/name" android:text="@string/unknown" />
 
-            <TextView
-                android:id="@+id/name"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:textSize="20sp"
-                android:layout_marginStart="10dp"
-                android:layout_marginBottom="20dp"
-                android:textStyle="normal" />
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Gender:"
-                android:textSize="18sp"
-                android:textStyle="normal"
-                />
-
-            <TextView
-                android:id="@+id/gender"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:layout_marginBottom="20dp"
-                android:textSize="20sp"
-                android:layout_marginStart="10dp"
-                android:textStyle="normal" />
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Blood Group:"
-                android:textSize="18sp"
-                android:textStyle="normal"
-                />
-
-            <TextView
-                android:id="@+id/blood_group"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:textSize="20sp"
-                android:layout_marginBottom="20dp"
-                android:layout_marginStart="10dp"
-                android:textStyle="normal" />
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Email:"
-                android:textSize="18sp"
-                android:textStyle="normal"
-                />
-
-            <TextView
-                android:id="@+id/email"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:layout_marginBottom="20dp"
-                android:textSize="20sp"
-                android:layout_marginStart="10dp"
-                android:textStyle="normal" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Contact Number:"
-                android:textSize="18sp"
-                android:textStyle="normal" />
-
-            <TextView
-                android:id="@+id/mobile_num"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:textSize="20sp"
-                android:layout_marginBottom="20dp"
-                android:layout_marginStart="10dp"
-                android:textStyle="normal" />
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="City:"
-                android:textSize="18sp"
-                android:textStyle="normal"
-                />
-
-            <TextView
-                android:id="@+id/city"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-
-                android:textSize="20sp"
-                android:layout_marginStart="10dp"
-                android:textStyle="normal" />
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent">
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/edit_btn"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Edit Profile"
-                    android:textSize="20sp"
-                    android:padding="15dp"
-                    android:backgroundTint="#00BCD4"
-                    app:cornerRadius="12dp"
-                    android:layout_gravity="center"
-                    android:layout_margin="20dp"
-                    android:textColor="@color/black"
-                    android:textStyle="normal"
-                    android:gravity="center"/>
+                <TextView style="@style/Copy" android:id="@+id/email" android:text="@string/unknown" />
             </LinearLayout>
         </LinearLayout>
-    </androidx.cardview.widget.CardView>
 
+        <LinearLayout style="@style/Row" android:minHeight="64dp">
+            <TextView style="@style/Copy" android:text="@string/mobile_number" />
 
-</LinearLayout>
+            <TextView style="@style/Label" android:id="@+id/mobile_num" android:text="@string/unknown"
+                android:layout_width="0dp" android:layout_weight="1" android:gravity="end" android:paddingStart="12dp" />
+        </LinearLayout>
+        <View style="@style/Divider" />
+
+        <LinearLayout style="@style/Row" android:minHeight="64dp">
+            <TextView style="@style/Copy" android:text="@string/city" />
+
+            <TextView style="@style/Label" android:id="@+id/city" android:text="@string/unknown"
+                android:layout_width="0dp" android:layout_weight="1" android:gravity="end" android:paddingStart="12dp" />
+        </LinearLayout>
+        <View style="@style/Divider" />
+
+        <LinearLayout style="@style/Row" android:minHeight="64dp">
+            <TextView style="@style/Copy" android:text="@string/gender" />
+
+            <TextView style="@style/Label" android:id="@+id/gender" android:text="@string/unknown"
+                android:layout_width="0dp" android:layout_weight="1" android:gravity="end" android:paddingStart="12dp" />
+        </LinearLayout>
+        <View style="@style/Divider" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Submit" android:id="@+id/edit_btn" android:text="@string/edit_profile"
+            app:icon="@drawable/ic_edit" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Action.Link" android:id="@+id/logout" android:text="@string/log_out"
+            app:icon="@drawable/ic_logout"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>

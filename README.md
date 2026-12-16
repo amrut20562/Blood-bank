@@ -1,126 +1,82 @@
 # 🩸 Blood Bank Management System (Android App)
 
 ## 📌 Overview
-The **Blood Bank Management System** is an Android-based mobile application designed to connect blood donors and recipients on a single platform. It helps manage blood donation, requests, and inventory efficiently, especially during medical emergencies.
+The **Blood Bank Management System** is a robust Android application designed to bridge the gap between blood donors and recipients. Originally built with Firebase, it has been migrated to a **local MySQL database** using JDBC for enhanced control over data and offline accessibility within local networks. 
 
-The system provides a **centralized and real-time solution** to reduce delays in finding blood and improve communication between users.
+The system streamlines blood donation tracking, request management, and real-time inventory monitoring to save lives during medical emergencies.
 
 ---
 
-## 🚀 Features
+## 🚀 Key Features
 
-- 🔐 User Registration & Login  
-- 👤 Profile Management  
-- 🩸 Blood Donation Module  
-- 📢 Blood Request System (with emergency flag)  
-- 🔄 Request Status Tracking (Pending, Approved, Rejected, Completed)  
-- 🧬 Blood Compatibility Matching  
-- 📦 Real-time Blood Inventory Management  
-- 🛠️ Admin Dashboard for monitoring system activities  
+- 🔐 **Authentication:** Secure user registration and login using JDBC-based credentials and `SharedPreferences` session management.
+- 👤 **Profile Management:** Users can update their personal details, blood group, and contact information.
+- 🩸 **Donor Discovery:** Search for available blood donors by city and blood group.
+- 📢 **Blood Requests:** Raise emergency blood requests with real-time status tracking (Pending, Approved, Rejected, Completed).
+- 📦 **Inventory Management:** Tracks blood stock across different groups (A+, O-, etc.) and manages expiry dates.
+- 🛠️ **Admin Dashboard:** Centralized control for managing users, approving requests, and monitoring the blood supply chain.
 
 ---
 
 ## 🏗️ System Architecture
 
-The application follows a **3-tier architecture**:
-
-- **Presentation Layer:** Android UI (Java + XML)  
-- **Application Layer:** Business logic (authentication, matching, validation)  
-- **Data Layer:** MySQL database (via JDBC connectivity)  
-
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** Java, XML (Android)  
-- **IDE:** Android Studio  
-- **Backend:** JDBC Connectivity  
-- **Database:** MySQL  
-- **Platform:** Android (API 24–34)  
+- **Frontend:** Native Android (Java + XML) using Material Design components.
+- **Backend Logic:** Asynchronous database operations using `ExecutorService` and `Handler` to ensure a smooth UI experience.
+- **Data Layer:** Local MySQL Database accessed via JDBC.
+- **Session Persistence:** `SharedPreferences` for maintaining login states without relying on external cloud providers.
 
 ---
 
-## 📂 Project Modules
+## 🛠️ Tech Stack & Dependencies
 
-- **Authentication Module** – User login & registration  
-- **Profile Module** – View/edit user details  
-- **Donor Module** – Manage donor info & history  
-- **Request Module** – Raise & track blood requests  
-- **Inventory Module** – Manage blood stock  
-- **Admin Module** – Control users, requests & data  
+- **Language:** Java
+- **UI Framework:** XML (Android Layouts)
+- **Database:** MySQL 5.1.x
+- **Connector:** `mysql:mysql-connector-java:5.1.49` (Android-compatible version)
+- **Network:** `usesCleartextTraffic="true"` for local DB connections.
+- **Build System:** Gradle (Kotlin DSL)
 
 ---
 
 ## ⚙️ Installation & Setup
 
-### 1. Clone the repository
-git clone https://github.com/your-username/blood-bank-app.git
+### 1. Database Configuration
+1. Install **MySQL Server** on your host machine.
+2. The schema is automatically managed by the `DatabaseHelper.java` class upon first connection, but you can manually use `schema.sql` if provided.
+3. Ensure your MySQL user has sufficient permissions to `CREATE` and `INSERT`.
 
-### 2. Open in Android Studio
-- Launch Android Studio  
-- Select **Open Project**  
-- Navigate to the project folder  
+### 2. Configure Local Environment
+Create or edit `local.properties` in the project root and add your database credentials:
+```properties
+db.url=jdbc:mysql://YOUR_COMPUTER_IP:3306/blood_bank?useSSL=false
+db.user=your_username
+db.pass=your_password
+```
+*Note: Use your local IPv4 address (e.g., `192.168.1.5`) instead of `localhost` so the Android device can reach the server.*
 
-### 3. Setup Database
-- Install MySQL  
-- Create database and tables (users, donors, requests, inventory)  
-- Update JDBC connection details in your code  
-
-### 4. Run the App
-- Connect an Android device or emulator  
-- Click **Run ▶️** in Android Studio  
-
----
-
-## 🧪 Testing
-
-- Unit Testing for individual modules  
-- Integration Testing for system workflow  
-- Input validation for secure data handling  
+### 3. Build & Run
+1. Open the project in **Android Studio**.
+2. Sync Gradle to download the `mysql-connector-java:5.1.49`.
+3. Connect an Android device (connected to the same Wi-Fi as the DB server).
+4. Click **Run ▶️**.
 
 ---
 
-## 📊 Results
+## 🛠️ Migration Details (Firebase to MySQL)
 
-- Efficient handling of blood donation and requests  
-- Real-time inventory updates  
-- Improved response time during emergencies  
-- Secure and reliable system performance  
-
----
-
-## 🔮 Future Enhancements
-
-- GPS-based donor search  
-- Push notifications for urgent requests  
-- Cloud database integration  
-- OTP-based authentication  
-- Web version of the system  
+This project underwent a significant refactor to replace Firebase dependencies:
+- **Auth:** Migrated from `FirebaseAuth` to custom SQL queries.
+- **Database:** Replaced `FirebaseDatabase` (NoSQL) with `JDBC` (SQL).
+- **Driver Compatibility:** Specific use of MySQL Connector `5.1.49` to avoid `NoClassDefFoundError` related to `java.sql.SQLType` in modern JDBC 8.x drivers on Android.
+- **Dynamic Schema:** The `DatabaseHelper` class ensures tables like `users`, `donors`, `blood_requests`, and `blood_inventory` exist on startup.
 
 ---
 
 ## 🤝 Contribution
-
-Contributions are welcome! Feel free to fork this repository and submit pull requests.
-
----
-
-## 📚 References
-
-- Android Developer Documentation  
-- MySQL Documentation  
-- Java Documentation  
-- Software Engineering Books (Sommerville, Pressman)  
+Contributions are welcome! If you find bugs or want to suggest features, please open an issue or submit a pull request.
 
 ---
 
-## 👨‍💻 Author
-
+## 👨‍💻 Developer
 **Amrut More**  
-B.E. Student (SPPU)
-
----
-
-## ⭐ Support
-
-If you like this project, give it a ⭐ on GitHub!
+*Refactored and Migrated to MySQL for Local Network Resilience.*
